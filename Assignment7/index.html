@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Formula 1 Interactive Page</title>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body { background: #111; color: white; font-family: Arial; text-align: center; }
+    button { margin: 5px; padding: 10px 20px; background: crimson; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    button:hover { background: #ff3030; }
+    img { border-radius: 10px; margin: 10px; transition: 0.3s; }
+  </style>
+</head>
+<body>
+
+  <h1 id="title">Formula 1 Interactive Page</h1>
+  <p class="f1-driver">Charles Leclerc - Ferrari</p>
+  <p class="f1-driver">Max Verstappen - Red Bull</p>
+
+  <hr>
+
+  <p id="info">Ferrari is testing new upgrades for 2025 season!</p>
+  <button id="hideBtn">Hide</button>
+  <button id="showBtn">Show</button>
+  <button id="toggleBtn">Toggle</button>
+
+  <hr>
+
+  <img id="car" src="images/Ferrari.png" width="300">
+  <br>
+  <button id="fadeOut">Fade Out</button>
+  <button id="fadeIn">Fade In</button>
+  <button id="fadeToggle">Fade Toggle</button>
+
+  <hr>
+
+  <button id="togglePanel">Show Race Details</button>
+  <div id="panel" style="display:none; background:#222; padding:10px;">
+    <p>Monaco Grand Prix: May 25, 2025</p>
+  </div>
+
+  <hr>
+
+  <ul id="raceList">
+    <li>Bahrain GP</li>
+    <li>Monaco GP</li>
+  </ul>
+  <button id="addRace">Add Race</button>
+  <button id="removeRace">Remove Race</button>
+
+  <hr>
+
+  <img id="teamLogo" src="images/Ferrari.png" width="200"><br>
+  <button id="changeToRedBull">Change to Red Bull</button>
+  <button id="changeLink">Change Link</button>
+  <br>
+  <a id="teamLink" href="https://www.ferrari.com" target="_blank">Ferrari Website</a>
+
+  <hr>
+
+  <form>
+    <input id="name" placeholder="Your Name">
+    <input id="email" placeholder="Your Email">
+  </form>
+  <p id="output"></p>
+
+  <hr>
+
+  <img id="carBox" src="images/Ferrrari.png" width="150" style="position:relative; margin:20px auto; display:block;">
+  <button id="startRace">Start Race!</button>
+
+  <hr>
+
+  <h2>F1 Drivers Gallery</h2>
+  <div id="gallery">
+    <img src="images/MAXF.png" width="150">
+    <img src="images/LECLERC.png" width="150">
+    <img src="images/NORRIS.jpg" width="150">
+  </div>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
